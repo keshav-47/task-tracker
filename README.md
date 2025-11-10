@@ -98,7 +98,7 @@ Integrate with a REST API backend (optional)
 Keshav Mittal
 GitHub: keshav-47
 
-LinkedIn: linkedin.com/in/keshav-mittal-47
+LinkedIn: https://www.linkedin.com/in/keshav-mittal-70550723b/
 
 🪪 License
 
