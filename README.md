@@ -1,9 +1,3 @@
-Ah, I see what’s happening 👀 — in your screenshot, the README text is getting split into multiple code blocks (instead of one continuous section) because Markdown interprets nested triple backticks (```bash) as starting and ending new blocks.
-
-To make it one single block of text (so you can copy-paste easily into VS Code or GitHub without broken sections), here’s the entire README as plain text — no nested Markdown code fences that break rendering.
-
-Just copy this whole thing into your README.md file ⤵️
-
 🧩 Task Tracker CLI (Go)
 
 A simple command-line tool to track and manage your tasks — built with pure Go (no external dependencies).
